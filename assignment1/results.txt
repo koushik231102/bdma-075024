@@ -1,0 +1,152 @@
+﻿Members: 6
+Raw entries: 14
+{
+  _id: 'M01',
+  profile: {
+    name: 'Asha',
+    area: 'Saket'
+  }
+}
+{
+  _id: 1,
+  receipt: 'R01',
+  memberId: 'M01',
+  paidOn: ISODate('2026-10-01T00:00:00.000Z'),
+  amount: 1000,
+  method: 'UPI'
+}
+BEFORE
+Entries: 14
+Duplicate receipts:
+[
+  {
+    _id: 'R08',
+    copies: 2,
+    rowIds: [
+      8,
+      11
+    ]
+  }
+]
+Missing required field 1 [6]
+Amount stored incorrectly 1 [3]
+Non-positive amount 1 [12]
+Date stored incorrectly 1 [5]
+Outside Oct-Nov 2026 1 [14]
+Unexpected method 1 [4]
+Unmatched member 1 [13]
+Compare the two copies of R08:
+[
+  {
+    _id: 8,
+    receipt: 'R08',
+    memberId: 'M02',
+    paidOn: ISODate('2026-11-03T00:00:00.000Z'),
+    amount: 1500,
+    method: 'UPI'
+  },
+  {
+    _id: 11,
+    receipt: 'R08',
+    memberId: 'M02',
+    paidOn: ISODate('2026-11-03T00:00:00.000Z'),
+    amount: 1500,
+    method: 'UPI'
+  }
+]
+R03 amount converted: 1
+R04 spelling fixed: 1
+R05 date converted: 1
+R06 missing method labelled: 1
+Extra R08 copy: 1
+Negative receipt: 1
+No matching member: 1
+Outside study period: 1
+AFTER
+Entries: 10
+Duplicate receipts:
+[]
+Missing required field 0 []
+Amount stored incorrectly 0 []
+Non-positive amount 0 []
+Date stored incorrectly 0 []
+Outside Oct-Nov 2026 0 []
+Unexpected method 0 []
+Unmatched member 0 []
+Original entries retained: 14
+Q1. Members in Saket (embedded field)
+[
+  {
+    _id: 'M01',
+    profile: {
+      name: 'Asha'
+    }
+  },
+  {
+    _id: 'M03',
+    profile: {
+      name: 'Neha'
+    }
+  }
+]
+Q2. UPI receipts, highest amount first (INR)
+[
+  {
+    receipt: 'R05',
+    memberId: 'M05',
+    amount: 1500
+  },
+  {
+    receipt: 'R08',
+    memberId: 'M02',
+    amount: 1500
+  },
+  {
+    receipt: 'R01',
+    memberId: 'M01',
+    amount: 1000
+  },
+  {
+    receipt: 'R04',
+    memberId: 'M04',
+    amount: 1000
+  },
+  {
+    receipt: 'R10',
+    memberId: 'M04',
+    amount: 1000
+  }
+]
+Q3. Number of November receipts
+4
+Q4. November receipts with member names
+[
+  {
+    receipt: 'R07',
+    amount: 1000,
+    name: 'Asha'
+  },
+  {
+    receipt: 'R08',
+    amount: 1500,
+    name: 'Ravi'
+  },
+  {
+    receipt: 'R09',
+    amount: 1200,
+    name: 'Neha'
+  },
+  {
+    receipt: 'R10',
+    amount: 1000,
+    name: 'Aman'
+  }
+]
+Q5. Check total receipts and rupees across both months
+[
+  {
+    _id: null,
+    receipts: 10,
+    totalINR: 12100
+  }
+]
