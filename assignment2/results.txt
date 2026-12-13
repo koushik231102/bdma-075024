@@ -1,0 +1,356 @@
+﻿orders 99441
+customers 99441
+payments 103886
+Unique keys verified
+Invalid order/customer keys or purchase timestamps: 0
+Invalid state codes: 0
+Unexpected statuses: 0
+Payment categories and source exceptions
+[
+  {
+    _id: 'boleto',
+    rows: 19784,
+    zeroInstalments: 0,
+    nonPositive: 0
+  },
+  {
+    _id: 'credit_card',
+    rows: 76795,
+    zeroInstalments: 2,
+    nonPositive: 0
+  },
+  {
+    _id: 'debit_card',
+    rows: 1529,
+    zeroInstalments: 0,
+    nonPositive: 0
+  },
+  {
+    _id: 'not_defined',
+    rows: 3,
+    zeroInstalments: 0,
+    nonPositive: 3
+  },
+  {
+    _id: 'voucher',
+    rows: 5775,
+    zeroInstalments: 0,
+    nonPositive: 6
+  }
+]
+Payment rows with no matching order (empty means none)
+[]
+All H1 purchases: 41187
+Delivered H1 purchases: 40273
+Delivery checks and ranked states
+{
+  missingState: [],
+  validOrders: [
+    {
+      rows: 40270
+    }
+  ],
+  lateOrders: [
+    {
+      rows: 3477
+    }
+  ],
+  allStates: [
+    {
+      _id: 'AL',
+      orders: 160,
+      late: 40,
+      latePct: 25
+    },
+    {
+      _id: 'CE',
+      orders: 494,
+      late: 120,
+      latePct: 24.29
+    },
+    {
+      _id: 'SE',
+      orders: 97,
+      late: 22,
+      latePct: 22.68
+    },
+    {
+      _id: 'MA',
+      orders: 278,
+      late: 60,
+      latePct: 21.58
+    },
+    {
+      _id: 'PA',
+      orders: 353,
+      late: 72,
+      latePct: 20.4
+    },
+    {
+      _id: 'PI',
+      orders: 206,
+      late: 41,
+      latePct: 19.9
+    },
+    {
+      _id: 'TO',
+      orders: 109,
+      late: 19,
+      latePct: 17.43
+    },
+    {
+      _id: 'BA',
+      orders: 1322,
+      late: 227,
+      latePct: 17.17
+    },
+    {
+      _id: 'RJ',
+      orders: 4923,
+      late: 812,
+      latePct: 16.49
+    },
+    {
+      _id: 'ES',
+      orders: 822,
+      late: 135,
+      latePct: 16.42
+    },
+    {
+      _id: 'MS',
+      orders: 327,
+      late: 47,
+      latePct: 14.37
+    },
+    {
+      _id: 'RR',
+      orders: 17,
+      late: 2,
+      latePct: 11.76
+    },
+    {
+      _id: 'PE',
+      orders: 633,
+      late: 73,
+      latePct: 11.53
+    },
+    {
+      _id: 'RN',
+      orders: 192,
+      late: 21,
+      latePct: 10.94
+    },
+    {
+      _id: 'SC',
+      orders: 1488,
+      late: 157,
+      latePct: 10.55
+    },
+    {
+      _id: 'PB',
+      orders: 190,
+      late: 20,
+      latePct: 10.53
+    },
+    {
+      _id: 'GO',
+      orders: 804,
+      late: 72,
+      latePct: 8.96
+    },
+    {
+      _id: 'RS',
+      orders: 2136,
+      late: 182,
+      latePct: 8.52
+    },
+    {
+      _id: 'DF',
+      orders: 885,
+      late: 68,
+      latePct: 7.68
+    },
+    {
+      _id: 'MG',
+      orders: 4735,
+      late: 356,
+      latePct: 7.52
+    },
+    {
+      _id: 'MT',
+      orders: 390,
+      late: 28,
+      latePct: 7.18
+    },
+    {
+      _id: 'AM',
+      orders: 50,
+      late: 3,
+      latePct: 6
+    },
+    {
+      _id: 'PR',
+      orders: 2070,
+      late: 113,
+      latePct: 5.46
+    },
+    {
+      _id: 'AC',
+      orders: 20,
+      late: 1,
+      latePct: 5
+    },
+    {
+      _id: 'RO',
+      orders: 85,
+      late: 4,
+      latePct: 4.71
+    },
+    {
+      _id: 'SP',
+      orders: 17453,
+      late: 782,
+      latePct: 4.48
+    },
+    {
+      _id: 'AP',
+      orders: 31,
+      late: 0,
+      latePct: 0
+    }
+  ],
+  priority: [
+    {
+      _id: 'BA',
+      orders: 1322,
+      late: 227,
+      latePct: 17.17
+    },
+    {
+      _id: 'RJ',
+      orders: 4923,
+      late: 812,
+      latePct: 16.49
+    },
+    {
+      _id: 'ES',
+      orders: 822,
+      late: 135,
+      latePct: 16.42
+    },
+    {
+      _id: 'PE',
+      orders: 633,
+      late: 73,
+      latePct: 11.53
+    },
+    {
+      _id: 'SC',
+      orders: 1488,
+      late: 157,
+      latePct: 10.55
+    }
+  ]
+}
+Payment coverage, method counts and credit card instalment rates
+[
+  {
+    coverage: [
+      {
+        _id: 'multiple',
+        orders: 1097
+      },
+      {
+        _id: 'single',
+        orders: 39176
+      }
+    ],
+    totals: [
+      {
+        _id: null,
+        orders: 39174,
+        paidBRL: Decimal128('6260693.32')
+      }
+    ],
+    methods: [
+      {
+        _id: {
+          band: 'A: under R$100',
+          method: 'credit_card'
+        },
+        orders: 13694,
+        paidBRL: Decimal128('830074.61')
+      },
+      {
+        _id: {
+          band: 'A: under R$100',
+          method: 'boleto'
+        },
+        orders: 3974,
+        paidBRL: Decimal128('231759.81')
+      },
+      {
+        _id: {
+          band: 'A: under R$100',
+          method: 'debit_card'
+        },
+        orders: 322,
+        paidBRL: Decimal128('18226.14')
+      },
+      {
+        _id: {
+          band: 'A: under R$100',
+          method: 'voucher'
+        },
+        orders: 280,
+        paidBRL: Decimal128('15697.57')
+      },
+      {
+        _id: {
+          band: 'B: R$100 or more',
+          method: 'credit_card'
+        },
+        orders: 16798,
+        paidBRL: Decimal128('4205648.67')
+      },
+      {
+        _id: {
+          band: 'B: R$100 or more',
+          method: 'boleto'
+        },
+        orders: 3705,
+        paidBRL: Decimal128('866292.47')
+      },
+      {
+        _id: {
+          band: 'B: R$100 or more',
+          method: 'debit_card'
+        },
+        orders: 249,
+        paidBRL: Decimal128('63645.37')
+      },
+      {
+        _id: {
+          band: 'B: R$100 or more',
+          method: 'voucher'
+        },
+        orders: 152,
+        paidBRL: Decimal128('29348.68')
+      }
+    ],
+    cards: [
+      {
+        _id: 'A: under R$100',
+        cards: 13694,
+        instalments: 6280,
+        instalmentPct: 45.86
+      },
+      {
+        _id: 'B: R$100 or more',
+        cards: 16798,
+        instalments: 13455,
+        instalmentPct: 80.1
+      }
+    ]
+  }
+]
